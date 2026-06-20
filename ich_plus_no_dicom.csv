@@ -1,0 +1,480 @@
+patient_id,patient_name,report_id,study_date,id_type,reason,epidural,subdural,subarachnoid,intracerebral
+P-202506053148,WANZAU^ANNA,a0e81b89-42fa-465d-a3df-2ff58cab6054,2025-06-05,P-202X (different system),different hospital system (not in this PACS),,yes,,yes
+P-202506093160,NZIOKA^COSMAS,3b9f93ac-6500-46e0-bdf0-b43914225daf,2025-06-09,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202506103168,MAKAU MUSYOKA^JOHN,2d452b0e-31a9-4ce8-b03e-28466da3ee72,2025-06-11,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202506113178,MWANZIA^SAMSON,335b5f12-49b8-4b00-827e-b5cd31f19ba1,2025-06-11,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202506133184,WAITA^CHARLES,72732cfc-8be3-478c-ae04-64fdaf5f1682,2025-06-13,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202506133190,WANZAU^ ANNA,c13c4632-b1d3-4430-b0c8-2ff878f0ebb0,2025-06-13,P-202X (different system),different hospital system (not in this PACS),,yes,,yes
+P-202506133191,MBINDYO^FRANCIS,344de3ff-bd51-45fb-887d-75b7c6a1b4a5,2025-06-13,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202506153200,KAVISA^JOYCE,f58e4dbb-3ad7-454c-a2b8-14533eeffd9e,2025-06-15,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202506153201,NZUKI^ROBERT  MUSYA,675e853d-b5cb-46e0-bd06-804ab5d96ba7,2025-06-15,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202506163214,NGELE^MUTHUKA,efb33582-135b-47ac-99b4-f353f1eda36a,2025-06-17,P-202X (different system),different hospital system (not in this PACS),,yes,yes,yes
+P-202506303298,KELI^STEPHEN,f73a43ed-9a69-47e6-8b12-c216f2703ddf,2025-07-01,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202507033315,NYAMAI^ NZILE,4a8e017c-5b69-4720-bf54-c75fea263f79,2025-07-03,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202507043320,KIOKO^PAUL,0614ef90-20f0-42e2-bfae-a27eb36a8c04,2025-07-04,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202507093335,KELI^STEPHEN,bcac9f74-6a00-47af-879b-708485aaf789,2025-07-09,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202507113348,KIMU^AUGUSTUS,aaeca510-e9af-41c8-8d88-98bdcacdc967,2025-07-12,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202507163371,NZOMO^NDUKU,803e93fa-70f1-4337-b240-abd2459e5e6b,2025-07-16,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202507183381,MUTUA^BENARD,16a5a0de-12ef-428b-9b57-1321dd35b60e,2025-07-18,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202507183399,MUTUA^FIDELIS,7b251766-5ad3-4f83-9ca3-239196d8d4b8,2025-07-18,P-202X (different system),different hospital system (not in this PACS),,yes,,yes
+P-202507183400,NGULI^PRISCILLA,6318d653-c3bf-4cad-8aad-9ced72b712c0,2025-07-18,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202507203407,MUTUSE^JOHN,a631ab4b-ae0e-4a6d-873e-7ca596256ac7,2025-07-20,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202507203410,MWANZIA^JOSEPH,98142376-6e2e-42db-9acd-09e6e0ab2b9e,2025-07-21,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202507223426,MUTHOKA^ALEXANDER,9df84fb0-a16c-4181-b219-40b804265b61,2025-07-22,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202507223431,MWANZIA^JOSEPH,75a91020-a608-40ee-8840-50bbda405e3b,2025-07-22,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202507233440,NDUKU^JULIANA,63d70c8a-6569-4db7-8484-71b0d81eeeb2,2025-07-23,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202507243463,NYOLE^KATEE,3258c385-7c78-40d9-a550-72e56d80936e,2025-07-24,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202508013525,WAMBUA^PATRICK,63240a49-cb52-4d3f-adf2-92e16d118270,2025-08-01,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202508053557,WASUA^ STEPHEN,7f00f9a0-9239-44ae-9384-82036d4baee2,2025-08-05,P-202X (different system),different hospital system (not in this PACS),,,yes,
+P-202508053558,WAMBUA^VICTOR,fbec3e85-c998-4565-9468-cc22de2b9ab9,2025-08-05,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202508073569,SILA^ JONATHAN,1377161c-2d29-4ba8-8a5a-6b3ee55817e7,2025-08-07,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202508123610,MUTUKU^BOAS MUTUNGA,585ae2c9-de28-47a2-a3d0-065cfeabac6e,2025-08-12,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202508123611,JONATHAN^MUTINDA,c569a793-e988-43d3-ab49-62e223f8cde6,2025-08-12,P-202X (different system),different hospital system (not in this PACS),,,yes,
+P-202508123612,MUTUA^WANZUU,2914c3ce-fbda-46c4-b7da-4cb4873959ee,2025-08-12,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202508123613,MWENDWA^KELVIN,404b4c41-3a3f-4372-a014-ebadd33466fa,2025-08-12,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202508123616,MALINDA^MARY,51ead539-eaaa-4142-8833-5ae5ca105fc4,2025-08-13,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202508133617,MUTUNGA^ MUSYOKA,6b3f9535-d7a2-4fc4-8a1b-ade288c83e38,2025-08-14,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202508193643,NGUUE  NDUNDA^STEPHEN,d3f5e0c8-71eb-4101-acd5-315d6c32bc09,2025-08-20,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202508203650,MUSYOKA^MULINGA,a28c1249-2adf-4ffd-867f-3d149051cad4,2025-08-20,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202508213663,WAMBUA^MWONGELI,e7026a23-4b4f-45c2-a1f7-73045b4b0d88,2025-08-21,P-202X (different system),different hospital system (not in this PACS),,yes,yes,
+P-202508223665,MATUKU^MUUO,acbf0071-3b59-4db8-af3d-a5ef153308e9,2025-08-23,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202508233670,MUEKE^TABITHA,68780453-e0fe-479a-b9f0-f8e46fef8e14,2025-08-24,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202508243675,JAMES^IRENE  MWENDE,2cc6f0f8-9625-4011-a4ae-a75a70bc0870,2025-08-24,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202508273707,MUTUA^ BONIFACE,826fc2ed-ed25-4ed0-9919-ba1e1aa455f7,2025-08-27,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202508313757,MUMO^VINCENT,751db23b-0f0d-4bb2-afd1-04d83f445285,2025-08-31,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202508313758,MUTUA^CHRISTOPER,b9aed3de-6fba-4ab6-b4fd-f341e3d78d81,2025-08-31,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202509033776,KIMEU^ PETER,4fa2aa4a-9e5a-4589-bbd2-a13f57db34a4,2025-09-03,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202509033782,MUTHINI^VICTOR,34064947-0d66-45ac-a0aa-58bc5ca9a5d2,2025-09-03,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202509043785,KALEKYE^ELIZABETH,4a7cb97f-a4d1-4b33-9ea3-7a3cfc5d511b,2025-09-04,P-202X (different system),different hospital system (not in this PACS),,yes,yes,
+P-202509083834,KIMEU^PIUS,9adeca64-5ad7-48cd-910b-a81cbb3e054f,2025-09-08,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202509093848,KIOKO^DENIS,989e515c-22c7-4371-949c-39e84c13229e,2025-09-10,P-202X (different system),different hospital system (not in this PACS),,yes,,yes
+P-202509153890,MUTUKU^MARTIN,18db2bc5-f0f4-458e-afbb-7447feb36aef,2025-09-15,P-202X (different system),different hospital system (not in this PACS),,yes,,yes
+P-202509158928,MAIRURA^JARED,00577d2a-da63-408f-ad4f-60c522c7d8d6,2025-09-15,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202509163928,WAMBUA^CHARLES,b05fa485-39b6-4772-8af4-0a255e5fe850,2025-09-16,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202509183951,MULEI^FELIX,f73606b1-8c10-4213-8d45-6b29f0da5a51,2025-09-19,P-202X (different system),different hospital system (not in this PACS),yes,yes,yes,yes
+P-202509203966,MUNYAO^JOSEPH,3ed0a4b0-0941-46c8-b8a1-3a6a936f1a65,2025-09-20,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202509223996,TABITHA^ANABEL,f1dda71d-d65f-4369-ab60-0ab011de27b4,2025-09-22,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202509254032,MULEI^FELIX,bfe25e57-74e0-4718-97d6-ccf992c26053,2025-09-25,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202509254035,MUTUNGA^PAUL,8733cbf8-b0c7-4729-90ed-d172dc8ad611,2025-09-25,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202509254039,MASIKA^SYOWASYA,77a180cd-8a5a-404b-89b7-6426026d38ce,2025-09-25,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202509274050,KIENDI^JACKSON,72809502-163f-4f5e-a820-c05d65e53e1c,2025-09-27,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202509294064,MUTHEU^ESTHER,86ff354a-2713-45f5-a416-dd7fd85041b5,2025-09-29,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510014091,WELELI^WASYA,8046f418-c5d9-4ff5-8c9b-106185e3905a,2025-10-01,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510024099,MAKOBANI^JAYRUS,e481f685-8154-4718-87ad-86e9aea82f79,2025-10-02,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510024103,KYUMWA^SAMSON,d45584a3-02a7-48a1-a1dc-d3922a341278,2025-10-02,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510044123,KYUMWA^SAMSON,b87b16ea-779c-4f48-9968-189e3f2fc1cb,2025-10-04,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510044127,MWANZIA^DANIEL,fc0ff1b3-c8f1-4089-8c36-12a59483e36f,2025-10-05,P-202X (different system),different hospital system (not in this PACS),yes,yes,yes,
+P-202510064146,NZIOKA^MUTIE,538e15fe-ee0c-49e3-b4a8-9118edf343ae,2025-10-06,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510084181,MUSAU^BENSON,c13c8ca6-f50d-4148-9427-79d89d963aca,2025-10-08,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202510104209,MWENDWA^HENRY,6ea75cab-9ac8-415c-8658-c54c419744e0,2025-10-10,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202510114212,^SAMSON KYUMWA KIMWELI,76c1635a-cedb-4b65-a522-17bb453fc757,2025-10-11,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510134238,MULEI^FELIX,09152161-5ddc-4f88-a9df-be00fade3adb,2025-10-13,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202510144248,SILA BENSON,182ae143-d0bb-44d3-8ec9-0ad3d3f08ef8,2025-10-14,P-202X (different system),different hospital system (not in this PACS),yes,,yes,yes
+P-202510154273,MUTUNGI^KATINGIMA,899791b9-56d6-414d-9132-4893fc01a1a9,2025-10-15,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510154282,KYALO^WAMBUA,03ba9670-e5f0-4929-b8c7-61fae234ca9c,2025-10-15,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510154291,SILA^JULIUS,f1b36a60-9e00-4649-9b56-666cc68333d9,2025-10-15,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510164297,KATUNGI NDAVI,4e923364-c31e-41bd-ac17-00af4c08b46c,2025-10-16,P-202X (different system),different hospital system (not in this PACS),yes,,,yes
+P-202510164304,MWENDWA^GEORGE,4f2e5956-05ea-4b3b-87bb-fc7b38a8e588,2025-10-24,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510164304,MWENDWA^GEORGE,bf45f847-74dd-45ca-b1cf-04f7bf21a78e,2025-10-16,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510184311,NDAVI^KITUNGI,fc3b887c-f17a-4c83-a886-4417dae49810,2025-10-18,P-202X (different system),different hospital system (not in this PACS),,,yes,
+P-202510184315,KAVATA^GEORGE,22a2479a-3b0d-491e-93b8-b676f704d747,2025-10-18,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510184316,KANIINI^ANGELINE,3b802f72-9424-4fc3-a39a-1c17d1052b2f,2025-10-18,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510194327,MBITHI^NGILA,9ee6b42e-2aef-4a18-99b4-f3c8cf44a0ea,2025-10-19,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510194329,NDETO^KALEVU,470143d0-ecc3-4c51-a920-e360f2938d3a,2025-10-19,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510194336,KYALO^LUKE   WAMBUA,c470be4a-01f7-47bf-a2a5-f035c0ab1682,2025-10-19,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510204342,^JARIUS MATINA MAKOANI,79994a2a-38e5-44b5-beef-1e22f5d8683e,2025-10-20,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510214356,NZIOKA   KITAKA^MUTIE,9f71b9b9-005c-4c95-b281-7b4fa98f1f92,2025-10-21,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510219005,VINCENT^MOGI,b5fbb537-d00d-45a6-879b-786ec1a0ad54,2025-10-21,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510224369,KING'OKU^SHANE,3d4fc17a-3a8e-481c-9cb9-334e4d7469d9,2025-10-22,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510224372,KANINI^ANGELINA,d5073d9a-ccae-458d-a110-341cb0b8e2d9,2025-10-22,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510224372,KANINI^ANGELINA,79d336fb-3e8a-4b9d-a67e-7c6d672261f7,2025-10-22,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510229013,OBAE NYAMEINO 55 YEARS^ESAU,cf138284-2d7f-4d0d-913e-afdccdbf46c0,2025-10-23,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510229013,OBAE NYAMEINO 55 YEARS^ESAU,5a068d69-1d97-4670-8ccf-8163d449ec51,2025-10-23,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202510234386,LENKAI^JEREMIAH,26d22c36-c4da-484a-9c34-f0cad973d27d,2025-10-23,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510234386,LENKAI^JEREMIAH,797f527e-d048-4f18-82c9-d2bfc2e1752c,2025-10-23,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510234402,NDETO^KALEVU,090ac011-a6b3-4a71-be2a-778ddf88e826,2025-10-23,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510249028,KOMBO^SHEM,8bd4e0bd-64c5-408f-946e-1e9db274c634,2025-10-24,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510279043,NYANCHAMA^NANCY,73fb5aba-bae9-4b10-8794-27e906217721,2025-10-27,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510284447,NYAMAI^SHAME KINYOKO,76e45a51-09e7-45be-9527-38a0caf6272a,2025-10-28,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202510284458,MUENDI^TELESIA,28be3cc4-bf42-4372-955d-53cbed4654af,2025-10-28,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202510314501,MUTUKU^LAWRENCE,e8a60c85-0c9c-4a84-a5cc-c713d51fb083,2025-10-31,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202511019075,NYABERI^MIKE,5ec8bbdf-4390-43a9-9bca-9acfc10274b6,2025-11-01,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511024514,MUSYOKI^FRANCIS,3baf4f95-aae2-4152-9161-115ff26d38d3,2025-11-02,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511029078,MYAMBOGA^FRANCIS,9f5ea675-c21e-4196-9f36-70b87f8bfa97,2025-11-02,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511034518,NDETO^KALEVU,ea83a274-5095-40b5-bf03-f3c6d7010c11,2025-11-03,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511039086,ATIKA^STANSLUS,09ee4798-d297-4d93-ac5f-b23cfb11950b,2025-11-03,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511039092,RIOBA^JAMES,48760e61-241b-41bb-88a7-25667a448181,2025-11-03,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511059099,MORAA ORECHI^AGNES,118a9dcb-15be-4cfd-923a-935f83d9bc32,2025-11-05,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511074551,^TIMOTHY MUTHINI MWELU,d3dd9520-c8a5-47e8-ad67-9f1b42ce0a6d,2025-11-07,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511084561,^JACKLINE NDUKU,abd614ec-9949-4b8b-83a9-9271739f2b02,2025-11-08,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511094569,^JAPHETH MUENDO,2f0ff912-bb0a-41cd-b2f7-e9812189ddad,2025-11-09,P-202X (different system),different hospital system (not in this PACS),yes,,,
+P-202511099132,KEMUMA OANGE^GRACE,939b6e35-4296-4d72-b27c-7c2d4c01e800,2025-11-09,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511104573,^CLARA MUTHEU MUSYONI,6c9ee575-942f-4bf6-9378-cfb1a7b14d1a,2025-11-10,P-202X (different system),different hospital system (not in this PACS),,yes,yes,yes
+P-202511114585,^ONESMUS KIMEU JOHN,a2ea190c-a33c-4b6d-b794-f53ba2849a47,2025-11-11,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511114587,^FRANCIS MUSYOKI MUTUA,7787f28a-d395-4a56-a424-1355950bfc01,2025-11-11,P-202X (different system),different hospital system (not in this PACS),,yes,,
+P-202511114591,KYALO^AGNES MUTHENYA,1c0d36f4-4da1-4d07-b21b-250ba0624cfa,2025-11-11,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511119150,KENANDA ORWARU^MOSES,009f08a1-a847-4134-a7db-92111747ed80,2025-11-11,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511124598,KALUKI^CYRUS MWENDWA,ec9b3037-aca9-4135-aea9-83a3abccc1d8,2025-11-12,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511134619,^CLARA MUTHEU MUSYONI,82382b5b-7d26-4098-bbfa-743e048304ae,2025-11-13,P-202X (different system),different hospital system (not in this PACS),,yes,,yes
+P-202511144625,^MWAKA KAKUNIA MUKEKU,90c7ac6f-c07d-4271-a62c-ad2529634765,2025-11-14,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511164634,KITONYI^MICHAEL    MUTUKU,de75df28-c6a8-411d-99e7-3ff9ba589689,2025-11-16,P-202X (different system),different hospital system (not in this PACS),,,yes,yes
+P-202511164638,MUSYIMI^MUNYAANYI,8079a876-0ca3-41ed-bbb6-f4122501dfed,2025-11-16,P-202X (different system),different hospital system (not in this PACS),,,yes,
+P-202511174657,MUSYIMI^MUNYAANYI,9e703e26-a675-42d6-8a04-133bc6cf1798,2025-11-17,P-202X (different system),different hospital system (not in this PACS),,,yes,
+P-202511194685,KINGOO MWANGANGI^JOSEPH,061a4657-9d1b-4ff3-b371-b1ba90d8de96,2025-11-19,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511204690,^JOSEPH KING'OO MWANGANGI,ceb387a0-30af-46f7-8a07-8ea6fc8314dd,2025-11-20,P-202X (different system),different hospital system (not in this PACS),,,,yes
+P-202511279249,ATIKA^STANSLOUSE,ff364a27-67e3-42af-aa20-bde72236df04,2025-11-27,P-202X (different system),different hospital system (not in this PACS),,yes,,
+PH-12008,ANNAH WANGUI JOHN,b3201cea-4595-476e-8cf2-700987d63f43,2025-10-02,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-12044,MARY NYANGARA OSORO,fffe0f24-f138-439c-9fe4-db9fc40369e2,2025-05-09,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-12044,MARY NYANGARA OSORO,8da9c009-2697-4acb-945c-e3bb516abd52,2025-05-09,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-14898,EUNICE WANJIRU GATHUNGU,af401df0-1fc5-41db-bfa2-f41f97992047,2025-07-03,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-14898,EUNICE WANJIRU GATHUNGU,48bb9ac8-e2e9-4aa0-a387-41247435df08,2025-06-19,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-15100,JOHN WAIREGI THUKU,4e78da5c-c512-4207-8655-3b2524ea9435,2025-07-17,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-16201,FRANCIS KIMANI MWANGI,8e1bbd1e-264a-49f2-9a7a-438684953779,2025-10-01,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-16406,JAMES KIMANI^MBUTHIA^^^,761a456f-5e7e-4abf-bda9-a32b37c415c4,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,f98c6842-81d9-4791-9e84-b32a0a69f371,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,dc24b64f-d82a-477d-b516-8cd25f7a18b8,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,c422eb69-8348-4522-94fc-c5201483e512,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,42f3c3e7-2fe6-4a35-8a03-1467a8092aab,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,a7b21516-28ec-41da-abbf-a1868acecd2b,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,d362ccc3-f22b-4089-993d-9c6225376c2c,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,94a8ad6b-de66-4e2c-8b20-ea2e9dc5f5e1,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,6caa2614-238c-49ef-b45d-d09df580a6c0,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,9dc96d8d-bab0-4975-ae43-2217e04ec308,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,1177ce71-97b6-4e92-a310-e2b1ab89a47c,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,b6a4af7c-91e4-45da-b026-14c6d1f09f43,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,e014cd0a-2cdb-4f07-9884-543f298218b7,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,d0b2eb22-9a1c-4e8e-ac8f-2a4e105dedf4,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,b577314e-24d1-4bd8-b4b6-577eceefd449,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KIMANI^MBUTHIA^^^,fdbb7088-c898-407f-8952-44dc068da152,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-16406,JAMES KARIMI^MBUTHIA,cee79098-7c5e-46d9-8aab-5584fb36657d,2025-04-14,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-17580,HARRY MAINA KAMAU,38dfea45-754c-492b-a254-afd3653082ec,2025-06-10,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-17603,ROBERT GATHERU NDEGWA,198e767a-9fb0-4f62-86f4-b61a048c5e35,2025-10-05,PH (this PACS),not present in obtained DICOMs,yes,yes,yes,yes
+PH-17893,SOPHIA MAVUTI MUNENE,edcfba99-bc07-4fd6-adc2-d2e3b4341ea2,2025-05-24,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18243,JOHN  THUO WANJAU,f144bd4a-cec6-4343-a9aa-985a0b0b7f23,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,6aada74e-c18f-4296-b776-fe4c94260cdc,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,62eff8a0-27a4-45d5-8a30-22b6f9a40bee,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,a5a4a14e-0c19-4a63-bd15-d59a41cb04d8,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,92f9f878-177b-49d1-a0b1-99a69c6836f9,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,1d6862ab-b0bf-4b35-8da5-ec447052ec2f,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,370becc9-2270-40e2-865c-ce95029eaeff,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,6562ae72-0cb5-4b88-a117-4e3fa180c678,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,e7870a09-7337-4a16-a12c-b6ebf0a13e74,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,7e8e4666-9020-4425-9113-62ffcf8b1f38,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,708f70b7-5744-478f-a85b-e43da6a0dd6e,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,4b46ffcd-92d4-4e33-85b1-73aaf847f81a,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,2d9d7dd5-61c4-4d07-ab4d-9b3e712d7b7c,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,deea1edd-0828-4928-9827-694b7d1efe9d,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,8940511f-8023-4a83-aa30-0f77b1e0d87c,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,2a944fef-9674-4879-8428-8ac1b8695766,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,dc31181a-3a1d-4bb0-bbf1-c9fdcbaab74c,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,9cb7777b-5054-4f1d-a7f0-a2a9eb3e9abe,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,3f6b592f-2d9d-47b1-ba5c-c8dea5b2def7,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,b454fbce-d17c-4936-be96-f9e75da15efc,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,11af8e95-bb86-47d4-b8e7-0ebbc4455dd9,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,fd0a9b48-54e8-4559-9e93-8cd6fff04f2e,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,0eb79604-8505-45e9-b0bf-cc8a096f1da6,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,e9aea86a-d73d-4fec-aef3-e6d04c95405b,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,bbdd6b4c-6621-4ff2-a7ec-40a22c49adae,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,b9575276-d2ee-4b4d-96ea-457acce1fd0f,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,a138ffb4-46b6-4ea6-838a-99ce7b0d686a,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,77e943a5-f359-4919-83d0-7ae206c5304b,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,bffbdd87-ce20-425d-b185-e8a7920ad934,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,3ebb70fb-2342-48e8-a7a4-a9af3eed6578,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,ee697887-fa70-4f69-956c-415a51a4cd36,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,c2df79e7-5cd5-4146-8efa-7ddee86232b1,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,6ee07b04-22dc-4536-9b40-ee0665d16f31,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,63ddba64-52cd-4ad5-8676-c1f0df4b7085,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,b1381a20-0a0a-4e0e-a3a7-054c55619f90,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,4c2c20aa-e125-4836-841e-fd700a021148,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,12eb7e6a-0d9d-4615-b4b8-f1b441240af3,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,419b5cc4-3dca-40df-86ff-ddb85f6e373d,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,
+PH-18243,JOHN  THUO WANJAU,001256e7-5965-4693-841a-358e6cf98524,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,39e86798-72c3-4706-8dc5-57e49432f7c1,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,0b2edd81-a54b-49c2-8b41-997fde1aab9a,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,f841fb1d-2613-425d-beff-f0701cff844c,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,9cf62c6e-6dd7-4e7e-8368-5ca56e508cb0,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18243,JOHN  THUO WANJAU,063e1d59-7649-477c-94e7-64c4bb823404,2025-04-17,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18282,GEOFFREY NGANGA^GICHIA,505811d4-d802-4075-a1b8-cc998620525a,2025-04-18,PH (this PACS),not present in obtained DICOMs,,yes,yes,
+PH-18338,ANTONY KIPRUTO^ROTICH,9e8480cc-49fb-4871-b6f3-5b8a2530420a,2025-04-21,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-18338,ANTONY KIPRUTO^ROTICH,c14c6e29-c2f0-4711-92a2-6af3a0acdd18,2025-04-21,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-18341,JANE WAITHERA^GATHII,a5c469c8-e12d-4f8a-8b2d-1851b5bdf337,2025-04-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18341,JANE WAITHERA^GATHII,c626f7f7-e2d8-42de-94b7-f5d71f00b843,2025-04-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-1840,MESHACK KIBET KIPSOTO,c593b992-4378-491f-b65d-f859456c21fd,2025-04-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-1840,MESHACK KIBET KIPSOTO,0a5d0ea4-19af-46a1-afab-7655352e4704,2025-04-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-1840,MESHACK KIBET KIPSOTO,3b8cd915-4d32-4c51-9376-e7408b785329,2025-04-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18402,HANNAH WANJIRU GITONGA,432b6a2b-6c0e-435d-a72c-0030412cd9d7,2025-04-23,PH (this PACS),not present in obtained DICOMs,,yes,yes,
+PH-18402,HANNAH WANJIRU GITONGA,7230614e-d4fd-4535-8160-36516b2118fe,2025-04-23,PH (this PACS),not present in obtained DICOMs,,yes,yes,
+PH-18433,DAVID NGATIA WANJOHI,5e035947-9e06-4834-89f2-755dfe4d5a71,2025-04-24,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18433,DAVID NGATIA WANJOHI,1c9eae9a-dfa9-4a8b-9e40-8007bcfec2c6,2025-04-24,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18468,PURITY MUGURE MWANGI,24158091-388c-4d90-96dd-546833ca02ec,2025-04-25,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18468,PURITY MUGURE MWANGI,cbcfd9b4-076f-469f-a006-2ba6173d1e57,2025-04-25,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18488,PERIS NJAMBI KORI,758c3cc6-242f-4a54-a363-d7014e82ea38,2025-04-27,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18565,KAMAU GATUKU,78b5af18-ced1-4725-8db6-612f7f97e858,2025-04-29,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-18618,SAMUEL MBUTHIA^NDERITU,bbbea48d-79f8-48f1-94f3-098b1ee632a5,2025-04-30,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-18619,DOUGLAS WANJOHI^MWANGI^^^,aedf144c-7977-4118-ab17-f1b2d835c0f7,2025-04-30,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-18702,NAHASHON MWANGI^NGANGA,14119ec7-8995-4f1b-8a8c-4ca17139cd38,2025-05-04,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-18702,NAHASHON MWANGI^NGANGA,32a1986f-8d1e-47ec-a25c-bd1fb2cc6e91,2025-05-04,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-18741,ROSEMARY KARIMI WANJUKI,fd398729-3b6d-4cf9-ae95-40831bdc0353,2025-05-06,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-18892,PAUL THEURI WANJOHI,c112a2e6-4baf-455e-9166-0a8250e50d23,2025-05-10,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-18919,MARGARET NJERI^MWANGI,7d61c968-4e0a-4961-9e0c-fbb7ade8ed8b,2025-05-12,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19008,DAVID MWAURA^NGIGI,76b532bf-31d7-4943-8c53-ae87a30d7993,2025-05-14,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-19093,JOSEPH LOKONDO^EWOI,159794dc-4a61-4b4e-85ad-d9cfa7c99325,2025-05-17,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-19103,MONCAH WANJIRA^KIBANYA,4ac082d0-0077-48c6-8e9e-3fdafc0779fa,2025-05-18,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19127,SOPIRA LEROMBE,5fad5adb-c140-41fe-9da3-e9dcbd38d0f5,2025-05-19,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-19233,ELIJAH WAHOME KUNYINYU,0408df43-29df-45d8-8ce0-535e4968c9dc,2025-05-27,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19233,ELIJAH WAHOME KUNYINYU,1526c581-197b-4a42-9f22-c3f0b4dbe1dc,2025-05-27,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19233,ELIJAH WAHOME KUNYINYI,14ecb3f1-c5b4-4fa5-84c7-1464589fc559,2025-05-22,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19256,JAMES KIGO NGARAMA,ae032f54-c53d-433b-bc97-bd060a8d3768,2025-05-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19257,PETER KINGORI KIAMA,48b44c2f-3be9-4aac-9308-12e8601252cf,2025-05-24,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-19267,MARIA WANJIKU MUYA,eeecb588-f8e2-4756-9798-c730066b228d,2025-05-28,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19268,MARGARET WANJIRU MWAURA,0ee9772c-7fa4-47dc-8039-5f79fed06ce7,2025-05-24,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19279,ZACHARIA NDUMIA MAINA,6a5959f9-62e0-4b21-a724-7ba5ab9adda6,2025-05-25,PH (this PACS),not present in obtained DICOMs,yes,yes,,
+PH-19314,LUCIA WANGARI^WAWERU,a81c02af-0023-4f4e-8533-e0b9e4112da5,2025-05-26,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19325,JOSEPH KARIUKI^KIARIE,299a7572-be7c-48f1-80de-2d76c3c39695,2025-05-26,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19334,JACINTA WANJIKU NDUNGU,31026208-5071-492a-b7fa-99e9bac181cb,2025-05-27,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19347,JOSEPH MBURU MWANGI,862df6e6-0a0d-4028-ac43-b47f94c04d6e,2025-06-09,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-19347,JOSEPH MBURU MWANGI,e8f7e566-e416-43f2-9271-efe14333ea6d,2025-05-31,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-19364,SAMUEL KAMAU MUNIU,8bef2222-e777-4c06-b113-28aff59e2ba2,2025-05-28,PH (this PACS),not present in obtained DICOMs,yes,,yes,yes
+PH-19463,KENNEDY MWANGI GATOHO,4b4adf5b-b0f3-4663-9675-6a1a24d8906f,2025-05-31,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-19489,HANNAH NYAMBURA^KAMAU,54a823c1-616f-4a6e-8808-8cdf0cad588e,2025-06-01,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-19506,ASENATH YATOR^JETALAM,01125285-31f0-4c4a-80c0-64922fe5fbb5,2025-06-02,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19512,JOSEPH MAINA NJUGUNA,80763dc1-4d91-496b-b874-358ed8c96742,2025-06-02,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-19533,BRIAN AKURE WILSON KIPTURU,dc50d812-b72d-4635-93e5-45c7397de03b,2025-06-03,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19603,TERESIAH MIMBI MWANGI,6c84380e-7d43-489c-9cdf-2d6b04757b01,2025-06-05,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19636,EUNICE MUTHONI,6345b04b-4109-4b31-b167-6510ab5bdb0c,2025-06-06,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19672,DAVID MBUGUA KAMAU,c1483ae7-8655-4dde-8418-842d3ed5ad7e,2025-06-07,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-19677,AINEYA WANYONYI NABISU,51eb22bb-6627-42d6-9354-35fc18edea25,2025-06-08,PH (this PACS),not present in obtained DICOMs,,yes,yes,
+PH-19684,JAMES MBUTHIA MWANGI,9f1fb8ce-0b7b-4562-9fa7-0ebfc6ad99ef,2025-06-08,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-19716,DAVID MWANGI NGANGA,a65f2578-9260-4382-838f-8ec48f34ad94,2025-06-09,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19798,JOHN NGUGI MBUGUA,eb0d190d-fbfa-4ab7-930c-22b6264e1fcc,2025-06-20,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-19968,FRANCIS MUIGA KARANJA,ca25a178-360f-4de0-8a27-c9b5918460ca,2025-06-17,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-20013,LYDIA WAMBUI GAKUI,cc1bc65d-c590-4881-b7ff-7fb10bd21453,2025-06-19,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20028,MARTINE KIPKORIR SIELE^^^^,ac430f9e-9f9f-4d33-a2c0-8ec21de1090b,2025-06-19,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-20028,MARTINE KIPKORIR SRELE^^^^,13b2a155-c600-41dc-b2bb-26d399a7b937,2025-06-19,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-20074,JULIUS MWANGI GITHINJI,3992abc3-cc7a-41f3-a072-a7b30a318fa3,2025-06-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20101,PATRICK KIBET KOECH,cbd43299-749e-4431-a72b-52d435e77260,2025-06-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20129,WILSON WAMBUGU WAITITU,07223a21-da9b-4831-aa06-28e345b715eb,2025-06-24,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-20161,MARGARET WANJIKU MAINA,b9eb003d-6f50-4745-8f80-a5bd1176b9d1,2025-06-24,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20176,DAVID MUYA WANJIRA,6b41e733-c65d-40fb-9f5c-aec1d2be2acf,2025-06-28,PH (this PACS),not present in obtained DICOMs,yes,yes,,yes
+PH-20176,DAVID MUYA WANJIRA,2b3e38cd-79eb-4847-905a-3643b90e9786,2025-06-25,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-20210,LUCY WANJIRU WAITHAKA,b6397d18-cf02-435b-94fb-34c394482f75,2025-06-27,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20211,MBURU WA WAWERU,e927accd-cfa4-4c67-9075-46aee230da6a,2025-06-26,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-20230,HANNAH NYAMBURA KAMAU,4e3c7908-08fc-4b82-852e-b1950e090324,2025-06-27,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-20384,FELISHINA MWIHAKI NGECHU,a17d1923-5dde-4fc7-a571-8e3cea27549d,2025-07-03,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-20424,YATICH TUKA PARAS,9ae6bea4-a738-4db6-b4a8-ed3f59d54b32,2025-07-04,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-20457,LOISABA LEKULAL,cd95367f-ce96-483b-a88f-73b5842766a8,2025-07-06,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20464,ISAAC MAINA THUO,807048fd-e85c-4835-b990-8f3439a77e4f,2025-07-07,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20469,ALICE MUKUHI KIHIKA,1a4b688b-c881-4b90-827f-bf9c3fb2d67d,2025-07-07,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20472,JOHN KAMAU GACHERU,6e93ee94-6e4d-4768-9fe2-8c017454148a,2025-07-07,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-20543,WAMBUI^JULIUS KIARIE,b6a4c908-9d4c-46fa-b55e-dc9fc24cef90,2025-07-10,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20577,KIBURI^PAUL NDIRANGU,26a851c3-8ee4-4fbf-80b8-084e0b8846a7,2025-07-11,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-20676,MBATHA MWANGI^PAUL,d12034bf-19f1-44f5-900e-0d28e4679a0d,2025-07-14,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20750,ELIJAH NGUSI AYWAH,8a4f6d9d-3bbc-43a8-9c09-4680e504dbab,2025-07-15,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-20755,DAVID MAINA MBUTHIA,677bf6bf-7382-4b88-a704-a7fe7e8aa697,2025-07-16,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-20790,MWAI^WACERA SUSAN,fcdfa9af-8fbd-4789-b4d9-42e71ca79cf8,2025-07-17,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-20835,APPOLO^LEONARD KAMAU,4d978567-966d-4579-82a2-d93ade37a332,2025-07-18,PH (this PACS),not present in obtained DICOMs,yes,yes,yes,yes
+PH-20837,SUSAN WACHERA MWAI,fd43c976-815e-490b-829f-a7830713b75d,2025-07-19,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-20839,DOUGLAS WACHIRA WAHOME,b37b034b-56f7-41b1-895f-f8b268adee5c,2025-07-19,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-20882,WARIGIA MACHARIA^ANN,bf5cee15-fe3c-4133-831f-cbeb0276d512,2025-07-20,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20908,MARY WAMBUI WAIRIUKO,baf90f97-e1f6-4c45-a06a-3d6e3f5cd505,2025-07-21,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-20909,KAHIRA^JEMIMAH WANJIRU,ef91114a-3e48-4cb3-97c9-01a431bf1101,2025-07-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-20982,JOSEPH KIMITEI KIPKURGOI,67ab7c2d-5ba2-4c93-84ef-d27ed865f39d,2025-07-23,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-21002,GIAN GEORGE MUTAHI,216f6217-6c23-4eb0-ae93-5be5ee5729b1,2025-07-24,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-21038,JOHN NJOGU MUCHIRI,09bbb0fe-a242-426a-af0d-7e5f28919fe8,2025-07-25,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21053,JOSEPH MUITITHIA,67eb3a18-1b9c-4978-8b41-2b72d01c8690,2025-07-25,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-21075,TERESIA NAIPA LEWASO,3f2fdfbe-12a3-4fa4-9083-d2df79748d09,2025-07-26,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21087,EVANSON GITUNGO KANJA,ee642733-0d50-487e-9e71-e738c5a70e9a,2025-07-27,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-21102,MUSA CHEPCHIENG CHEPKEREU,c7c57c2e-627d-4d54-a511-5304493d809f,2025-07-27,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21109,SOLOMON MUIRURI NDUNGU,058c2c9f-ede4-4370-8d36-da475bae21b3,2025-07-28,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-21123,WILFRED KANANI MIGWI,9f7be639-688a-49e6-b9f6-4cbbc2689e42,2025-07-28,PH (this PACS),not present in obtained DICOMs,,yes,yes,
+PH-21173,ERICK MACHINA NGECHE,d4040cb2-0bb7-4b78-a0d9-59421cdf7e0e,2025-07-30,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-21221,CYRUS MATHENGE KIRIMA,0382cd3b-3ead-4095-8223-07802e64b50f,2025-07-31,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21287,PAUL NJOGU KARIUKI,070e01b5-d4f2-471a-8013-e4811ba191b1,2025-08-02,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21291,CYNTHIA KIPNGOK,aa3d16d8-0efb-4f6d-9135-b70758af91a6,2025-08-03,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21299,GABRIEL MUREITHI WACHIRA,dd16115c-1281-4907-a99a-a6fe440537bc,2025-08-03,PH (this PACS),not present in obtained DICOMs,yes,,yes,
+PH-21322,SAMUEL GAKUNA KIMANI,62ea4d3c-1fe0-448d-a1f2-6b46fa95d4f3,2025-08-04,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21324,GERALD MUTHUI MWANIKI,fa47e3c9-fb76-49d3-af53-ba41718a0efa,2025-08-04,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-21416,FLORA WANJIKU MWANGI,ba38052e-1221-41cc-8aa7-db2f94c7720f,2025-08-07,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21469,SIMON NDIRANGU KINGORI,02b29662-04c5-452f-8e09-ae29bd5bf7a6,2025-08-09,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21476,SANGETI LEKODONYO,b29008d8-d2ab-43c3-914f-6c9ba3e51b86,2025-08-10,PH (this PACS),not present in obtained DICOMs,yes,yes,,yes
+PH-21494,TERESIAH WAMBUI MWANGI,6777549f-8a77-4026-a753-76fbde4688d8,2025-08-11,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21509,SAMUEL MAINA MWANGI,7d64b20f-6d37-43fd-926c-31df52c7dc9f,2025-08-11,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-21525,EWOI EKIALANI RIKAMUE,5e7ec772-8f18-4e4d-94b8-a13ac6a77686,2025-08-11,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-21554,JOHN NDUNGU RUGE,b115865c-2bfa-4b39-b0e4-93f1b67a2d54,2025-08-12,PH (this PACS),not present in obtained DICOMs,yes,,yes,yes
+PH-21557,KARANI YOHANA MANGENYI,61ff6c31-ab00-4a7f-8998-c0d2c756c796,2025-08-12,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21582,EUNICE WANJIRU GATHUNGU,6de918f4-a05a-4216-9c50-cf302227755a,2025-08-13,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-21591,WILSON KIPKUUI CHEPTOO,7b3653a6-eb1a-44c5-b64b-b6312b9f56ee,2025-08-13,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21649,WAIRIMU MWANGI MACHARIA,4e353d83-5276-4e5f-a455-15f7e318ae03,2025-08-15,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-21651,STANLEY KARIUKI MWANGI,edde5223-b221-48e2-9634-6334453066c2,2025-08-16,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-21932,KWANA LENTIRANGOI JULIUS,8946a4a5-420e-4cfc-80e2-a2478c482e3b,2025-08-27,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-22050,PHILIP NG'ANG'A KIMANI,f2b971da-b918-4846-b895-c4fa3cbfcc10,2025-09-07,PH (this PACS),not present in obtained DICOMs,yes,yes,,
+PH-22318,DANIEL MAINA IRUNGU,07e74396-cc12-4f33-b92d-bbf1c979c7c7,2025-09-09,PH (this PACS),"study located, no pre-contrast series",yes,,,yes
+PH-22987,GRACE WACEKE CHEGE,2c9eae85-8e57-4da9-b004-d2294781fe08,2025-09-30,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-23021,PAUL NJOGU MAINA,5481ace7-453c-4fbe-9103-f94938eba7d4,2025-10-01,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-23065,MARY NYAMBURA^NDIRANGU,1cadea2d-b153-4df5-9328-caf87bb8769e,2025-10-03,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23069,HANNAH WANGECHI^CHEGE,07856052-2a61-48c3-9c48-53c18868e34e,2025-10-03,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23101,GRACE MUKAMI MWANIKI,fa610cf9-de48-4815-afd5-2610e2fb3904,2025-10-05,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23114,FRANCIS GICHUKI^NDIRANGU,0b71c4d5-15b2-45c3-b272-988a3befd02f,2025-10-05,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23148,ELIJAH CHESANG YATICH,102fc2d7-c365-410b-8483-e712b9b74faa,2025-10-06,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23164,JAMES KAGWAMBA NJUGUNA,0849d39c-be0b-470a-b84d-88fd8d5ed79f,2025-10-06,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-23185,PETER MAINA  WARUGURU,9f78533b-363b-4ef5-9c1a-7a404d31db27,2025-10-07,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23195,ROSE NJAMBI MWANGI,c69cfe5d-31bd-4b29-a3ee-c1923caa7cdd,2025-10-07,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23366,JOSEPH KIMANI MWANGI,a13cbf62-c629-44a8-ad15-1e0a67e80e52,2025-10-10,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-23444,SELINA WAMAITHA NGIGI,e4c98185-6dc8-4b6e-a545-523d94c9a269,2025-10-11,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23459,PAUL GITHINJI KIRATHE,ea14500e-dcdd-44b0-933a-6ccbb93be5ff,2025-10-11,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-23590,SAMSON NJENGA MAINA,9147bbc3-48fc-45b5-abd1-538fd0ee4007,2025-10-15,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-23631,STEPHEN MUGO^MUHUNYO,b38f99ce-a02a-43b1-a113-d125219fcba3,2025-10-16,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23673,MAKALA DIDIY BUTERE,3c8eb055-5789-4828-a56d-9e47c6ba21db,2025-10-18,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-23679,MERCY CHEPKOECH ROP,99125d15-a680-4a87-9712-d9d190d04825,2025-10-19,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-23719,IGNATIOUS KINGORI MUHENGERE,d1dc635f-6b7c-4fc8-8cda-b4299c567958,2025-10-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23779,JANE WANJIRU^MWANGI,cd127ccb-4a47-40cd-b2eb-64190c95d3f0,2025-10-22,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-23845,ALICE GATHONI NJOROGE,f1ae33e7-8a3b-4e94-9c63-7e6c0de61e9f,2025-10-28,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-23845,ALICE GATHONI NJOROGE,22f81761-017e-4c45-a02b-3da588c5ad9b,2025-10-25,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-23890,BENARD KARIUKI^WAHOME,7bc2bcbf-f934-4578-b4e8-013a4bc1bc09,2025-10-26,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-23993,ANNAH WANGUI^JOHN,6697a852-991e-45e6-be31-6bf8fa6d39de,2025-10-29,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24035,GODFREY NDEGWA GICHUKI,a4ad36db-ce6b-4af2-aeb1-a5a0b34135f1,2026-05-13,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-24045,JACKSON MWANGI NGANGA,15354058-8622-463f-aaae-f44d40886e56,2025-11-02,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-24045,JACKSON MWANGI NGANGA,ed51343e-7cf6-424f-9abe-9dc2d139fae2,2025-10-30,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24082,KELVIN MBURU WAMITI,a728403a-3283-4d86-9584-bbc2e9c4e265,2025-10-31,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-24112,JOHN MACHARIA^NYAGA,5d266aad-6da9-4794-86f1-b06586c9a4e7,2025-11-01,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-24151,SIMON MWANGI GITHUTHA,9a576c20-5eaa-4510-a05a-396c78a2d703,2025-11-02,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-24158,SIMON JUMA^KIMANI,5c7de018-8642-495e-808c-e23da8bd3790,2025-11-03,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24192,ABDI MOHAMMED LUSULU,f969d5db-1c3a-4ff8-b42c-3258e77acfd1,2025-11-03,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-24201,ANNAH WANGARI GITHAE,cefd70d1-bd8b-419f-893e-9b31f1c53188,2025-11-04,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24225,SAINAS LOSHAMI LEMIRISHO,fede2045-c11a-4ef2-8703-2041e4eb4a34,2025-11-04,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24232,SIMON MWANGI GITHUTHA,dd8f7922-f6de-4c51-84d9-6358eef00775,2025-11-04,PH (this PACS),not present in obtained DICOMs,yes,,yes,yes
+PH-24237,CHARLES NDERITU^NJUKI,5f07f9f8-cd6f-405f-8e2f-dfe52befa96e,2025-12-02,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24237,CHARLES NDERITU NJUKI,be2793df-fe1b-47ae-b9a1-bec61f8e7d41,2025-11-07,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24237,CHARLES NDERITU NJUKI,eeef67da-de0d-4aef-adbc-86799425a373,2025-11-04,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24241,SHADRACK MACHARIA WANJIRU,3e3a63d3-a667-45a7-b371-852d892c5f9e,2025-11-04,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-24325,MARTHA WANGECI KARARU,db1d980f-de5a-43e8-93c4-46f449023390,2025-11-06,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-24407,PIRAKWIANG PKENGETICH,f0fe4188-cc15-489e-8580-784fcfa1db8e,2025-11-09,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24409,JOHN KAMWARO^WANGECHI,8797efb3-824e-495d-8a29-2b1c12f2d32a,2025-11-09,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-24449,TABITHA WANJIRU NDIRANGU,c59a32ff-e3a1-48a4-b800-4623a8400da6,2025-11-10,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24469,GERALD KARAI MUTURI,230d757f-6e9b-473d-b9d2-247f7475cb6d,2025-11-10,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24510,ADRIAN WACHIRA WARUKIRA,c346923e-c218-4ac5-8cc2-4dff4bc0eebc,2025-11-11,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-24542,EUNICE MWIHAKI MUIRU,7a9d4a14-3079-425a-9919-baf8b97baa8e,2025-11-12,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-24547,EMMANUEL LETARE,14951da2-72b7-4397-8c32-5e6e3d95fcc8,2025-11-12,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-24582,NGOLU LENGAMADANY,d0474e20-36b0-47fb-b453-a33c50bee8a2,2025-11-13,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-24586,BEATRICE WANGARI MBUTHIA,d3c2c1f0-7550-43b2-bbf2-aecddb92d617,2025-11-14,PH (this PACS),not present in obtained DICOMs,,,yes,
+PH-24589,FRANCIS MBURU MWANGI,259f6a4f-0ea7-44e3-8ebb-c7adbfa41e3b,2025-11-14,PH (this PACS),not present in obtained DICOMs,yes,,,yes
+PH-24689,JAMES KIMANI MAINA,b18a7011-c641-4d34-bcef-6da368dc4932,2025-11-17,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+PH-24749,JOSEPH MWANGI^KAMANDE,b3bdf622-54d2-4565-9e10-cc266ae158ee,2025-11-18,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-24754,PETER MUGERA^MUTHUA,3cdbf392-985c-4733-967b-a1c0500cf1dd,2025-11-18,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24828,JOSHUA KIPTIKEN KALABATA,fa1a3861-8c8e-458f-8ea4-127cf0851256,2025-11-20,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-24869,STEPHEN KARANJA^NGWIRI,a65fb5bc-9416-4ea8-a311-b0672ad3d045,2025-11-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24888,SAMUEL KIPNGETICH NYONGO,bc775c4d-957b-4be2-a9b5-20956626740f,2025-11-22,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24896,JOSEPH NGURE,b705b6d0-267e-4934-8185-720f3788896a,2025-11-22,PH (this PACS),not present in obtained DICOMs,,,yes,yes
+PH-24904,PETER WAITHAKA KAMAU,6244febc-e137-445c-950b-d17428321162,2025-11-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-24918,ELVIS NJOROGE^WANGUI,7f136d93-6732-477d-82a4-1d29a6c98c8c,2025-11-23,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-25003,NELSON NJERU WANJIKU^^^^,1f4aaa65-8aac-489f-b2e0-a4ab4bbfa0cd,2025-11-25,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-25126,ALLAN KARIUKI MAINA,d12d9e42-9286-48f9-bf8a-3642adb80299,2025-11-29,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-25611,CATHERINE NYAMBURA^WANJOHI,88c06b15-aef4-40a1-a3f5-21525ac7e47a,2025-12-14,PH (this PACS),"study located, no pre-contrast series",,,yes,
+PH-25611,CATHERINE NYAMBURA^WANJOHI,a49a623d-4ef9-4a82-a3ef-44f21b2f01f6,2025-12-14,PH (this PACS),"study located, no pre-contrast series",,,yes,
+PH-25852,ELIZABETH WAIRIMU WAWERU,7d1ba739-11e3-4add-ad31-ffba18893357,2025-12-20,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-26481,JAYSON NGATIA WAITHAKA,8960802d-b389-47d5-a81e-af31337577eb,2026-01-08,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-28369,JOHN CHEGE KINYANJUI,190e3178-94b7-4bf0-aac5-681d148f215c,2026-02-18,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-28583,TERESIA NYAMBURA MWANGAI,1c7d0188-45c5-40d1-bf09-380b13711fd9,2026-02-23,PH (this PACS),"study located, no pre-contrast series",,,,yes
+PH-29659,JOSEPH KIPTANUI SANG,0936d638-c8a2-4e8a-9ad8-0cc223902de6,2026-03-17,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-29659,GRACE WAITHERA KAMAU,ee8557a2-d47a-4677-a3c3-cde6d570a6fb,2026-03-17,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-29702,STEPHEN MWANGI NDICHU,7de172f0-20d3-4c48-aca1-1c92b8eccb8f,2026-03-18,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-29720,SUSAN NJERI NDUNGU,4e925fd7-1886-4bfc-bfff-f204c9df6457,2026-03-19,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-30491,RUTH WANJIKU NJUGUNA,28b892d0-2460-4f12-a9ee-e8e3ee3d0d44,2026-04-04,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-31102,EMUDIO LOTUGOI,b61e26eb-de73-406f-9ddc-270d9749c113,2026-04-16,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-31195,ANN WAITHERA NGUMI,433f13c0-9ec3-4f06-9310-45f72fdad7af,2026-04-19,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32440,PAUL NDERITU NGAKU,a7c095a1-9a1b-46ff-8d1c-d2c184501d05,2026-05-15,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32440,PAUL NDIRITU NGAKU,fc08b213-72dd-4382-9da2-c5cadf930332,2026-05-14,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32498,DANIEL WAGURA NDUNGU,06a6d687-51ca-4f6a-8a2a-e3f04a5c40d0,2026-05-15,PH (this PACS),not present in obtained DICOMs,,yes,yes,yes
+PH-32558,JAMES KIMOSOP,17448b84-e8f1-4c95-9796-ff5e7b986c76,2026-05-16,PH (this PACS),not present in obtained DICOMs,yes,yes,yes,yes
+PH-32560,BONFACE NDERITU WANGUI,7cb1848b-43f4-4e34-b2e4-7250d931f519,2026-05-17,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32560,BONFACE NDERITU WANGUI^^^^,8df906c4-13d3-41a1-b977-2d2775c96e44,2026-05-16,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32560,BONFACE NDERITU WANGUI^^^^,6e3ac184-0b97-4114-91bf-f0c737245c4e,2026-05-16,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32580,MONICAH WANGARI^NJUGUNA,3a89f94f-350b-4a00-aee3-d04c80f7210f,2026-05-17,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH-32595,DAVID MWANGI NJAU,526540c2-b37f-4d98-85e4-37bf10ad868b,2026-05-17,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-32598,WILLIAM ARAP TOO SONGOL,21bfa0f1-e885-43ce-8ac9-3c4d6091c327,2026-05-17,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-32626,SULEIMAN WARUIRU KIBE,084aefb0-cd47-4b42-b3b3-8e8731103bb9,2026-05-19,PH (this PACS),not present in obtained DICOMs,,yes,,
+PH-32725,LIVINGSTONE KIGO^MWANGI,32a7691f-a990-48db-9906-237d94ab6596,2026-05-20,PH (this PACS),not present in obtained DICOMs,yes,,,
+PH-32768,PATRICK MWANGI^IRUNGU,16ff5951-c957-471e-966e-a4b5beeaf51d,2026-05-21,PH (this PACS),not present in obtained DICOMs,,,,yes
+PH22570,ERICK GITAU WAMBUI,ee0db9cb-21c2-4c41-a6d3-143829c72a40,2025-09-17,PH (this PACS),not present in obtained DICOMs,,yes,,yes
+000,LONGOROT ETANI,432eec65-4a06-4eaa-b286-79ac73c38eae,2025-05-23,other,not present in obtained DICOMs,,yes,,
+010492,ISACKO^DIBA,23c95927-876f-491d-82b5-198a1edf872c,2025-10-18,other,not present in obtained DICOMs,,,,yes
+052781,GATIMBI MARTHA,f30c93a7-0fcf-44d5-9b9c-d1231ab41b96,2025-10-18,other,not present in obtained DICOMs,,yes,,
+057263,JOSECK MWITI KIRIMI,2cd53267-2462-4560-b65c-6336a9d13549,2025-10-09,other,not present in obtained DICOMs,,,,yes
+058957,ANTONY MUCHUI,fdc28c2a-6a76-4f85-9326-2d4094143d80,2025-10-21,other,not present in obtained DICOMs,yes,,,
+059839,DAVID MURIIRA,dc4aeeeb-6192-44f3-acce-66cfa5462580,2025-10-14,other,not present in obtained DICOMs,yes,,,
+060793,PATRICK JOHN THIURU,073776b7-1f4f-42bf-b0df-cfd37905e66d,2025-10-21,other,not present in obtained DICOMs,,,yes,
+061045,JULIUS MAWIRA,16c31c7f-97da-4df6-a02e-d60957393a82,2025-10-28,other,not present in obtained DICOMs,yes,,,yes
+062292,MBUGU CHARLES,813ca2fd-992d-41af-8ebc-3ed68005133f,2025-10-27,other,not present in obtained DICOMs,,,,yes
+062314,CHARITY THIRINDI,16d270b6-77d2-498a-bc1d-38ab8d238eb1,2025-10-28,other,not present in obtained DICOMs,,,,yes
+062323,DOUGLAS MWITHIRA,41c8ce3a-9495-450f-a91b-4d89b84cdbc3,2025-10-27,other,not present in obtained DICOMs,,,,yes
+062327,COLLINS BARAKA,680a5f46-1527-45e1-ab2c-f1106fde35a0,2025-10-27,other,not present in obtained DICOMs,yes,,,
+062337,JOSEPH KIOGORA,e57b113c-82c7-47f1-8bf6-4e0912ed1765,2025-10-28,other,not present in obtained DICOMs,yes,,,yes
+063044,KIOGORA^LEWIS,64eab1ea-ebbd-4cd3-8d18-44e8b1e6f100,2025-10-31,other,not present in obtained DICOMs,yes,,,
+063193,STANLEY MWICHUIRI,b9c57acd-2b2f-4827-92b1-7d921c7d9c65,2025-11-01,other,not present in obtained DICOMs,yes,,,yes
+063285,MARY KABILU,8d42a835-46a9-4644-a093-92292e5c6c57,2025-11-01,other,not present in obtained DICOMs,,,,yes
+067497,BENSON^MUTHEE,29088c58-9607-4dbd-9bea-bee2d195a0d0,2025-11-20,other,not present in obtained DICOMs,,yes,,
+0P0565549,ANTONY ^MUTHARIMI,dbc2f692-6b7c-44ff-8be9-454bbf0c56ec,2025-09-30,other,not present in obtained DICOMs,,,yes,yes
+18143,KIPKOSKE ARAP RUTO,b6b72f79-0e57-4f1c-bc96-1f6ebe7cdfb4,2025-04-14,other,not present in obtained DICOMs,,yes,,
+18143,KIPKOSKE ARAP RUTO,c352e1c3-57c2-4fdb-af33-bd22d65525f5,2025-04-14,other,not present in obtained DICOMs,,yes,,
+18143,KIPKOSKE ARAP RUTO,47bf9fb6-5855-4c1d-af73-4c6a795e6ee7,2025-04-14,other,not present in obtained DICOMs,,yes,,
+18143,KIPKOSKE ARAP RUTO,8e3d89b8-e2bb-4511-a98e-2a87d5d8e478,2025-04-14,other,not present in obtained DICOMs,,yes,,
+18143,KIPKOSKE ARAP RUTO,ccc6af51-8316-4283-9a9e-12937243b565,2025-04-14,other,not present in obtained DICOMs,,yes,,
+18143,KIPKOSKE ARAP RUTO,4e64166d-6167-4a4a-9eff-5c5df6d47374,2025-04-14,other,not present in obtained DICOMs,,yes,,
+18143,KIPKOSKE ARAP RUTO,ae15b8a9-ef29-4b54-abc1-8871bc7b4900,2025-04-14,other,not present in obtained DICOMs,,yes,,
+22911,JOHNSON MUKANGA NGUGI,017684d4-4cd2-4b20-a9bb-16b5b6ae6dd3,2025-09-28,other,not present in obtained DICOMs,,,yes,yes
+23081,MARGARET NYOKABI KURIA,fc689a5d-e6b1-4ddb-bfb8-abd175127fa5,2025-10-03,other,not present in obtained DICOMs,,,yes,yes
+24213,LUCY^MAITHEKIA,7fa562fd-78e0-41d3-9313-bb93fb16fa2e,2025-10-12,other,not present in obtained DICOMs,,yes,,yes
+25100,FRANCIS KIRURI KINYUA,a0feb5b3-b82b-4558-8a1c-0ed1954ea1f9,2025-11-29,other,not present in obtained DICOMs,yes,,,
+3647728,KIRIANKI^JACOB,a69ab567-31cd-48ba-9f7b-47e2b4b34cde,2025-09-25,other,not present in obtained DICOMs,,,,yes
+55654,MARY^MUROKI,aee1ceb7-24bb-4586-ad4e-87aa7e5dec65,2025-09-25,other,not present in obtained DICOMs,,,,yes
+55676,JIMMY ^GUEREL,5e59aae0-e7e0-4b17-a218-2604e80f0e63,2025-09-25,other,not present in obtained DICOMs,,,,yes
+55948,M'MUCEKE^CIOMINYORI,98c29139-6b8a-4aea-8849-636aa921630b,2025-09-27,other,not present in obtained DICOMs,,,yes,yes
+55950,MAKENA^TRECY,100202f6-4b68-4060-9fd6-bda90422f772,2025-09-27,other,not present in obtained DICOMs,yes,,,
+56007,KITHINJI^GATROBU,dc1228e3-1b58-464d-9605-5862a0ef185b,2025-09-27,other,not present in obtained DICOMs,yes,,,yes
+56013,NELLY^KAIRUTHI,836412b7-6d5d-4e68-8c2c-9225b582235c,2025-09-27,other,not present in obtained DICOMs,,,,yes
+56049,MUGAMBI^EPHANTUS,1cd02c36-0b43-4a4a-a167-e810bef50f47,2025-09-27,other,not present in obtained DICOMs,,yes,,
+57565,JOYCE^KARIMI,2a9d1426-3c0a-4093-9300-7a22937ac5b3,2025-10-06,other,not present in obtained DICOMs,,yes,,
+58596,LUCY^KARWITHA,31eec0e1-3f31-40cf-aaad-a2355f1a075b,2025-10-08,other,not present in obtained DICOMs,,,yes,yes
+59182,BUNDI FRANCIS,b537e481-0026-47f6-b057-3c4108d91d9a,2025-10-12,other,not present in obtained DICOMs,yes,,,
+59195,ABRAHAM NJOROGE,f680b725-11f7-44a4-b963-dd57bd382dbf,2025-10-13,other,not present in obtained DICOMs,,yes,,
+59206,MWENDIA^MISHECKI,0f625cdc-20f0-46d9-b80c-c3ef2a78112e,2025-10-13,other,not present in obtained DICOMs,,yes,yes,yes
+59527 3,STEPHEN MUTHARIMI,8887b6c7-80a7-490a-9d32-d4f1be027311,2025-10-14,other,not present in obtained DICOMs,yes,,,
+59549,FINDESIO KIRIMI,fc7b0984-fb5c-430e-b0d9-e710f5b18b3f,2025-10-13,other,not present in obtained DICOMs,,yes,,
+59763,SAMUEL^MAORE,953ce617-7784-4f36-8db8-fd9dbd194408,2025-10-15,other,not present in obtained DICOMs,,,,yes
+59789,GRACE KANARI,d652190b-bbc4-421b-bc57-b7d7a015abf6,2025-10-14,other,not present in obtained DICOMs,,,yes,yes
+60100,NKUNJA FRANCIS,9ecabce3-48c2-4bc2-8bdf-bcdc99bfdf7d,2025-10-16,other,not present in obtained DICOMs,,yes,,
+60608,SHADRACK KABERIA,2d0338bc-ab2e-4d14-b0b3-77c79256f0fd,2025-10-19,other,not present in obtained DICOMs,,,,yes
+61648,PAUL^MUSA,1ec2d7ea-f0e9-4ff3-8281-b1b974eb47b9,2025-10-24,other,not present in obtained DICOMs,,,,yes
+61964,MURITHI^ELIJAH,ff79abd1-f71e-4c38-987b-b81a77a7eb58,2025-10-25,other,not present in obtained DICOMs,yes,,,
+61997,SUSAN^MUTUA,06d26160-149c-4ecc-9acc-aec20c2e094a,2025-10-26,other,not present in obtained DICOMs,,,,yes
+64712,COLLINS ^MUTWIRI,c300376c-594d-4c5f-9135-b96268a83fd0,2025-11-08,other,not present in obtained DICOMs,yes,yes,,yes
+OP 06161656,JOHN^MBURUGU,fe60567b-7f6c-4469-8433-d75d0f0922c9,2025-10-24,other,not present in obtained DICOMs,,,yes,yes
+OP- 056850,NGUGI^EVARLEE,8238c726-1c38-40d0-ab1d-6aa79bbb9ac0,2025-10-01,other,not present in obtained DICOMs,yes,,,
+OP-062910,NTHAMA^CIATAYA,f8e516df-c71a-41b9-8896-d45e59fe87b1,2025-10-31,other,not present in obtained DICOMs,,,,yes
+OP-063858,PATRICK^NTHIGA,ca0d942e-b5a1-4b55-91c8-22b3273edafe,2025-11-04,other,not present in obtained DICOMs,,,,yes
+OP-064466,AGNES^MAKENA,f4e0ec89-6a75-4a3f-b063-8d6422a8c9d2,2025-11-07,other,not present in obtained DICOMs,,,,yes
+OP055823,MUNGANIA^MUTUA,0ec44489-e23b-4e34-a1dd-a947fb99b722,2025-09-26,other,not present in obtained DICOMs,,yes,,
+OP056191,KIENDE^HAPPINESS,9d4a4ca6-6414-4e53-a281-fc95066eae76,2025-09-29,other,not present in obtained DICOMs,,,,yes
+OP0565547,UNKNOWN,53321af6-1c1d-42e6-8537-5573db01246d,2025-09-30,other,not present in obtained DICOMs,,yes,yes,yes
+OP057020,JOEL MIRITI,2c92feb9-15c3-440b-9125-345360d5ec3f,2025-10-01,other,not present in obtained DICOMs,,yes,,yes
+OP057108,SOLOMON^KIOGORA,13c34a16-1d4b-478b-abe0-de149cdf377e,2025-10-02,other,not present in obtained DICOMs,yes,,,
+OP057570,YUSSUF^DABASO,21d71233-fa25-4181-bf49-46933c3f8445,2025-10-04,other,not present in obtained DICOMs,,yes,,yes
+OP060793,PATRICK  ^THIURU,2712e3a4-4d3f-4dac-8b97-1b30e5778864,2025-10-25,other,not present in obtained DICOMs,,,yes,
+OP060793,PATRICK  ^THIURU,ab4ac3b4-8f1d-442f-b759-e032f7c58546,2025-10-22,other,not present in obtained DICOMs,,,yes,
+OP062318,ERICK^GIKUNDI,0cc98129-5c77-4a23-99f9-cfe94dd45dce,2025-10-28,other,not present in obtained DICOMs,yes,,,
+OP063378,ISIAH^MEME,f0990963-d740-4df8-ab71-7e90c74ac84b,2025-11-02,other,not present in obtained DICOMs,,,,yes
+OP063424,KOBIA^MURANGIRI,4c66e51b-d183-477b-a00d-fe69bd46bf13,2025-11-02,other,not present in obtained DICOMs,,yes,,
+OP064710,ERICK ^BUUNDI,6653e760-fce3-4870-bcd2-bd2391baab6b,2025-11-07,other,not present in obtained DICOMs,,,,yes
+OP064724,LEONARD ^GIKUBDI,98d352a4-49f0-4021-aeb5-ac52484a2a88,2025-11-08,other,not present in obtained DICOMs,,,yes,yes
+OP065053,BENJAMIN^KAGUTE KIRAITHE,9be96288-a7e9-46bf-aa7f-b5b8a2da5d91,2025-11-08,other,not present in obtained DICOMs,yes,,,
+OP065055,KEVIN^KALONZO,d03ce5f7-bab0-4685-a9a8-5d9710c72a79,2025-11-09,other,not present in obtained DICOMs,,,,yes
+OP067107,MUKARIA BRIAN,09da7d96-d0fe-438c-bd76-49dd875a6eb3,2025-11-18,other,not present in obtained DICOMs,,,,yes
+OP56386,CECILIA^NKATHA,f4421c7f-e47f-4626-935d-cda37594c3e8,2025-11-04,other,not present in obtained DICOMs,,,,yes
+OP56873,JUDITH^KIBOBORI,9b84043d-832c-4ce7-83d0-f69cbad66977,2025-10-07,other,not present in obtained DICOMs,,,,yes
+PEARL-PID-20260504-153638-0445,ANTONY KAMAU NAOMI,fd688df3-6e36-4a43-b4a1-8666d4ae0e73,2026-05-04,other,not present in obtained DICOMs,,yes,,yes
+Ph -20540,KARAU^SIMON KIHIU,c2118974-a068-4ae3-b772-be3b4788491b,2025-07-09,other,not present in obtained DICOMs,yes,,,yes
+op054299,NKUNJA^JULIUS,0f4a3dc4-071d-4e94-a32f-6eb02d076457,2025-10-04,other,not present in obtained DICOMs,,,,yes
+op057559,RAPHAEL^KITHINJI,908337ea-4444-4e52-9f5b-1f901592d2da,2025-10-04,other,not present in obtained DICOMs,yes,,,yes
+op58858,FESTUS^MURURU,d2426f5a-6d89-4878-8230-2d4e24c56249,2025-10-09,other,not present in obtained DICOMs,,,yes,
+op58858,FESTUS^MURURU,d8decccb-8f65-474f-a3f5-c4630efe33a0,2025-10-09,other,not present in obtained DICOMs,,,yes,
+op66416,M'MUTHUIRU^M'MWIRABUA,6f60dfa7-5c6d-40ec-85ae-8296e3d0f863,2025-11-15,other,not present in obtained DICOMs,,yes,,
